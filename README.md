@@ -19,7 +19,7 @@ A simple Python tool to check file extensions and identify file types.
 
 ## 🔧 How to Run
 ```bash
-python extension_checker.py
+python File_Extension_Checker.py
 ```
 # 📸 Sample Output
 
